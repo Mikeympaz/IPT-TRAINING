@@ -1,2 +1,2 @@
 # IPT-TRAINING
-This is a project that predicts the composition of the material so as to determine if its a rock or a mine underwater mainly to help submarines avoid them
+In this repositories there are various types of projects which I have done during my IPT-Training. The projects varies from practical illustrations provided by our facilitator, projects that I have practiced which are from previous kaggle(for learning purpose) competitions and without forgetting our group project together with my own project which is entitled trade chart analyzer. 
